@@ -72,9 +72,7 @@ Shipped in public on X ([@taisalless](https://x.com/taisalless)): launch with ~1
 | Repo | What it is |
 |------|------------|
 | [claude-usage-dashboard](https://github.com/eduardotai/claude-usage-dashboard) | Burnboard: local-first dashboard of token usage and API-equivalent cost across AI coding agents. |
-| [pixel-agents](https://github.com/eduardotai/pixel-agents) | Pixel office. Agents. |
-| [economizaia-local](https://github.com/eduardotai/economizaia-local) | Local-first Next.js fiscal simulation in the browser. |
-| [rundb](https://github.com/eduardotai/rundb) / [specrun](https://github.com/eduardotai/specrun) / [jogaliso](https://github.com/eduardotai/jogaliso) | PC game performance / community benchmarks. |
+| [rundb](https://github.com/eduardotai/rundb) | RunDB: community PC game performance database with real hardware reports, FPS data, settings, and compatibility insights. |
 
 More experiments and learning repos on the profile: games, tooling, Rocketseat / Odin full-stack practice.
 
