@@ -18,7 +18,7 @@ Self-taught builder from Rio de Janeiro. Portuguese citizen (nationality by attr
 |---------|------------|------|
 | ⚛️ **Physics Playground** | Interactive intro to physics: a live simulation first, then why it works, then the math built from your own numbers. Portuguese and English. | [physicsplayground.com.br](https://physicsplayground.com.br) |
 | 🤖 **How To Code With AI** | Bilingual (English / PT-BR) site of practical guides and summaries on coding with AI, for beginners and experienced developers. | [howtocodewithai.app](https://howtocodewithai.app) |
-| 🌃 **Neon Idle** | 2D cyberpunk action-idle game in Godot 4: a collectible android fights on its own while you manage gear, forge, talent trees, prestige and guilds. | — |
+| 🌃 **Neon Idle** | 2D cyberpunk action-idle game in Godot 4: a collectible android fights on its own while you manage gear, forge, talent trees, prestige and guilds. | [neon-idle.pages.dev](https://neon-idle.pages.dev) |
 | 🖥️ **instScreen** | Open-source screen, audio and voice sharing by link. P2P and encrypted; viewers just open the link. Native Rust app + browser. | [instscreen.com.br](https://instscreen.com.br) |
 
 ---
@@ -45,6 +45,8 @@ Shipped in public on X ([@taisalless](https://x.com/taisalless)): launch with ~1
 ---
 
 ## 🌃 Neon Idle
+
+**[neon-idle.pages.dev](https://neon-idle.pages.dev)**
 
 2D cyberpunk action-idle game built in **Godot 4 / GDScript**, playable in the browser. Interface in pt-BR and English.
 
